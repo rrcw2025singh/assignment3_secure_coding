@@ -30,3 +30,5 @@ public class App {
         System.out.println("Application finished.");
     }
 }
+
+// test scan trigger
